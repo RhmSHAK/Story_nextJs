@@ -20,7 +20,7 @@ const Banner = () => {
     }
 
     return (
-        <div className='h-[400px] bg-slate-300 text-center flex flex-col items-center justify-center gap-4 rounded'>
+        <div className='h-100 bg-slate-300 text-center flex flex-col items-center justify-center gap-4 rounded'>
 
             <h2 className='text-4xl font-bold'>Welcome to Our Website</h2>
 
